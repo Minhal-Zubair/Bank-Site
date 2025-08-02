@@ -1,0 +1,765 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#060802"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="keywords" content="frontend, backend, animation, CSS, web development, UX, UI, Paybank, user experience, financial services" />
+    <meta name="author" content="Patrique P Porto" />
+    <meta name="title" content="Paybank | The Bank That’s Yours" />
+
+    <!--============ CSS ============-->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/png" href="svg/logo-pay-bank.png">
+
+    <!--============ Primary Meta Tags ============-->
+    <title>Paybank | The Bank That’s Yours</title>
+    <meta name="title" content="Paybank | The Bank That’s Yours">
+    <meta name="description" content="Paybank is a modern banking experience, providing tailored financial solutions that are easy to use, secure, and made to fit your needs.">
+
+    <!--========== Open Graph / Facebook ===========-->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.paybank.com">
+    <meta property="og:title" content="Paybank | The Bank That’s Yours">
+    <meta property="og:description" content="Paybank is a modern banking experience, providing tailored financial solutions that are easy to use, secure, and made to fit your needs.">
+    <meta property="og:image" content="svg/metatag-paybank.png">
+
+    <!--=========== Twitter ===============-->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.paybank.com">
+    <meta property="twitter:title" content="Paybank | The Bank That’s Yours">
+    <meta property="twitter:description" content="Paybank is a modern banking experience, providing tailored financial solutions that are easy to use, secure, and made to fit your needs.">
+    <meta property="twitter:image" content="svg/metatag-paybank.png">
+
+    <!--============ SCRIPTS ============-->
+    <script src="js/svg-inject.min.js"></script>
+
+</head>
+<body>
+    
+    <!--================================-->
+    <!--============ HEADER ============-->
+    <!--================================-->
+    <header>
+        <nav>
+            <div>
+                <img src="svg/logo-pay-bank.png" class="icon" alt="" onload="SVGInject(this)" /> 
+            </div>
+
+            <div>
+                <div class="flex-start-row ">
+                    <div class="ml-3">
+                        <a href="#" class="disappear link-menu" data-i18n="nav-pj">Business Digital Account</a>
+                    </div>
+                    <div class="ml-3">
+                        <a href="#" class="disappear link-menu" data-i18n="nav-about">About Us</a>
+                    </div>
+                    <div class="ml-3">
+                        <a href="#" class="disappear link-menu" data-i18n="nav-features">Features</a>
+                    </div>
+                    <div class="ml-3">
+                        <a href="#" class="disappear link-menu" data-i18n="nav-app">Our App</a>
+                    </div>
+                    <div class="ml-3">
+                        <a href="#" class="btn-small btn-account" data-i18n="nav-open-account">Open Your Digital Account</a>
+                    </div>
+                    <div class="ml-3">
+                        <button class="btn-small language-toggle" onclick="changeLanguage()">EN</button>
+                    </div>
+                </div>
+            </div>
+            
+        </nav>
+    </header>
+
+
+    <!--========================================-->
+    <!--============ SCREEN LOADING ============-->
+    <!--========================================-->
+    
+    <div class="screen-loading flex-column">
+        <div class="logo-paybank">
+            <div class="logo-part-1"></div>
+            <div class="logo-part-2"></div>
+        </div>
+        <div class="bar-loader mt-1"></div>
+
+        <img src="svg/bg-hero.svg" class="svg-screen-loading" alt="" onload="SVGInject(this)" /> 
+    </div>
+    
+
+
+    <!--==============================-->
+    <!--============ HERO ============-->
+    <!--==============================-->
+    <div class="bg-black relative hidden py-5">
+
+        <div class="bg-hero">
+            <img src="svg/bg-hero.svg" class="svg-hero" alt="" onload="SVGInject(this)" /> 
+        </div>
+
+        <section class="container flex-center hero">
+            <div class="row">
+                <div class="grid-7">
+                    <h6 class="h7 uppercase color-gradient line-hero" data-i18n="hero-tag">A New Era</h6>
+                    <div class="">
+                        <h1 class="color-white">
+                            The bank <span class="icon1-hero">&nbsp;</span>
+                        for you to call <span class="icon2-hero">&nbsp;</span> <span class="color-gradient">home</span>
+                        </h1>
+                    </div>
+                    
+                    <p class="mt-3" style="max-width: 520px;" data-i18n="hero-description">
+                        Join the digital savings revolution of the future. Welcome to Paybank. Your digital bank, your digital money—this is the future.
+                    </p>
+
+                    <a href="#" class="btn mt-4">Join Us</a>
+
+                    <div class="mt-4">
+                        <img src="svg/fig10-paybank.png" class="icon-xxl" alt="" loading="lazy" />
+                    </div>
+
+                    
+                </div>
+                <div class="grid-5 relative div-card">
+
+                    <!--============ CARD VERSE ============-->
+                    <div class="card-fig card-verse card-transform-verse card-black">
+                        <div class="card-number p-2">
+                            <img class="card-chip" src="svg/chip.png" class="icon" alt="" onload="SVGInject(this)" />
+                            <img src="svg/mastercard-logo.svg" class="icon" alt="" onload="SVGInject(this)" />
+                            <h6 class="color-white h7 text-right mt-1">•••• 4859</h6>
+                        </div>
+                    </div>
+    
+                    <!--============ CARD FRONT ============-->
+                    <div class="card-fig card-front card-transform-front">
+                        <div class="card-logo p-2">
+                            <img src="svg/logo-pay-bank.png" class="icon" alt="" onload="SVGInject(this)" />
+                        </div>
+                        <div class="card-contactless p-2">
+                            <img class="card-chip" src="svg/chip.png" class="icon" alt="" onload="SVGInject(this)" />
+                            <img src="svg/icon-contactless.svg" class="icon-s" alt="" onload="SVGInject(this)" />
+                        </div>
+    
+                        <div class="card-content-description p-2">
+                            <h6 class="color-white h7">Cardholder: PATRIQUE P PORTO</h6>
+    
+                            <img src="svg/mastercard-logo.svg" class="icon mt-3" alt="" onload="SVGInject(this)" />
+                        </div>
+                    </div>
+
+                    <!--============ CARD ICONS ============-->
+                    <div class="bg-icon-white mr-1 icon-1-fig">
+                        <img src="svg/icon-smartphone.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+
+                    <div class="bg-icon-white mr-1 icon-2-fig">
+                        <img src="svg/icon-fingerprint.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+
+                    <div class="bg-icon-white mr-1 icon-3-fig">
+                        <img src="svg/icon-shield.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!--==============================-->
+    <!--============ TENHA CONTROLE ============-->
+    <!--==============================-->
+    <section class="container" id="section-1">
+        <div class="row">
+            <div class="grid-5">
+                <h6 class="uppercase color-gradient h7" data-i18n="control-tag">Total Control</h6>
+                <h3 class="mt-1" data-i18n="control-title">
+                    All your financial control in one place
+                </h3>
+                <p class="mt-3" data-i18n="control-description">
+                    See how you can manage your finances securely, quickly, and most importantly, from the comfort of your home using the Paybank app.
+                </p>
+
+
+                <!--============ CARD VERSE ============-->
+                <div class="relative" style="min-height: 420px;">
+                    
+                    <div class="card-fig card-verse card-transform-verse-2 card-black mt-5">
+                        <div class="card-number p-2">
+                           
+                                <img class="card-chip" src="svg/chip.png" class="icon" alt="" onload="SVGInject(this)" />
+                           
+                            <img src="svg/visa.svg" class="icon" alt="" onload="SVGInject(this)" />
+                            <h6 class="color-white h7 text-right mt-1">•••• 4859</h6>
+                        </div>
+                    </div>
+
+                    <!--============ CARD FRONT ============-->
+                    <div class="card-fig card-front card-transform-front-2">
+                        <div class="card-logo p-2">
+                            <img src="svg/logo-pay-bank.png" class="icon" alt="" onload="SVGInject(this)" />
+                        </div>
+                        <div class="card-contactless p-2">
+                            <img class="card-chip" src="svg/chip.png" class="icon" alt="" onload="SVGInject(this)" />
+                            <img src="svg/icon-contactless.svg" class="icon-s" alt="" onload="SVGInject(this)" />
+                        </div>
+
+                        <div class="card-content-description p-2">
+                            <h6 class="color-white h7">PATRIQUE PORTO</h6>
+
+                            <img src="svg/visa.svg" class="icon mt-3" alt="" onload="SVGInject(this)" />
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+            <div class="grid-1"></div>
+            <div class="grid-3">
+                <div>
+                    <div class="bg-icon">
+                        <img src="svg/icon-account.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="mt-2">
+                        <h6>Monitor Your Account</h6>
+                        <p class="mt-1">Track your account, make transfers, and payments wherever you are.</p>
+                    </div>
+                </div>
+
+                <div class="mt-5">
+                    <div class="bg-icon">
+                        <img src="svg/icon-bar.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="mt-2">
+                        <h6>Investments</h6>
+                        <p class="mt-1">Explore various investment options tailored to your investor profile.</p>
+                    </div>
+                </div>
+
+                <div class="mt-5">
+                    <div class="bg-icon">
+                        <img src="svg/icon-swap.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="mt-2">
+                        <h6>Currency Exchange</h6>
+                        <p class="mt-1">Access various currency exchange options with ease.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <div>
+                    <div class="bg-icon">
+                        <img src="svg/icon-no-tax.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="mt-2">
+                        <h6>No Fees</h6>
+                        <p class="mt-1">No hidden fees. Track your expenses easily and with transparency.</p>
+                    </div>
+                </div>
+
+                <div class="mt-5">
+                    <div class="bg-icon">
+                        <img src="svg/icon-card-virtual.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="mt-2">
+                        <h6>Virtual Card</h6>
+                        <p class="mt-1">Manage your credit card bill and shop online using your virtual card.</p>
+                    </div>
+                </div>
+
+                <a href="#" class="btn-freq mt-6 ml-3">Frequently <br/>Asked Questions</a>
+            </div>
+            
+        </div>
+    </section>
+
+    <!--==============================-->
+    <!--====== RESOLVA TUDO PELO APP ======-->
+    <!--==============================-->
+    <section class="container" id="section-2">
+        <div class="row">
+            <div class="grid-5">
+                <h6 class="uppercase color-gradient h7">Designed With You In Mind</h6>
+                <h2 class="mt-1">
+                    Resolve Everything via the <span class="color-gradient py-1">App</span> 
+                </h2>
+                <p class="mt-3">
+                     Access the Paybank app and handle everything in one place— from financial control, investments,
+                currency exchange, credit card management, bill payments, and much more.
+                </p>
+
+                <div class="flex-start-row mt-4 mb-2">
+                    <div class="bg-icon">
+                        <img src="svg/icon-chart.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="ml-2">
+                        <h6>Complete Control Over Your Spending</h6>
+                        <p class="p4 mt-1">Everything at your fingertips</p>
+                    </div>
+                </div>
+
+                <div class="flex-start-row mt-4 mb-2">
+                    <div class="bg-icon">
+                        <img src="svg/icon-investment.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="ml-2">
+                        <h6>Access to a Wide Investment Portfolio</h6>
+                    <p class="p4 mt-1">Everything at your fingertips</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-1 disappear"></div>
+            <div class="grid-6">
+                <img src="svg/fig-client.png" class="" alt="" onload="SVGInject(this)" /> 
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <!--==============================-->
+    <!--============ É A ONDA DO FUTURO ============-->
+    <!--==============================-->
+    <section class="container" id="section-3">
+        <div class="row">
+            <div class="grid-6">
+                <h6 class="uppercase color-gradient h7" data-i18n="future-tag">The Future</h6>
+                <h2 class="mt-1">
+                     It’s the Wave of the <span class="color-gradient">Future</span>
+                </h2>
+
+                <div class="flex-start-row mt-4">
+                    <a href="#" class="btn-white flex-start-row">
+                        <img src="svg/icon-apple.svg" class="icon fill-svg-green" alt="" onload="SVGInject(this)" /> 
+                        <h6 class="h7 ml-1">Apple&nbsp;Pay</h6>
+                    </a>
+                    <a href="#" class="btn-white flex-start-row ml-2">
+                        <img src="svg/icon-googleplay.svg" class="icon fill-svg-green" alt="" onload="SVGInject(this)" /> 
+                        <h6 class="h7 ml-1">Google&nbsp;Pay</h6>
+                    </a>
+                </div>
+                <p class="mt-3">
+                    Download the Paybank app from top app stores like the App Store, Google Play, etc.
+            </p>
+
+                <div class="flex-start-row mt-4 mb-5">
+                    <div class="bg-icon">
+                        <img src="svg/icon-arrow-up.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="ml-2">
+                        <h6>Guarantee Documents</h6>
+                        <p>At Paybank, your transactions are protected with guarantee documents.</p>
+                    </div>
+                </div>
+
+                <div class="flex-start-row mt-2 mb-5">
+                    <div class="bg-icon">
+                        <img src="svg/icon-card.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="ml-2">
+                        <h6>Fast Credit</h6>
+                        <p>Your credit is fast, secure, and hassle-free.</p>
+                    </div>
+                </div>
+
+                <div class="flex-start-row mt-3">
+                    <div class="bg-icon">
+                        <img src="svg/icon-download.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="ml-2">
+                        <h6>Fast Deposits</h6>
+                        <p>Deposit in minutes, safely and securely.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-6 relative flex-center px-5">
+                <img src="svg/fig9-paybank.svg" alt="" onload="SVGInject(this)" />
+
+                <div class="bg-icon-white" id="icon1-fig9">
+                    <img src="svg/icon-smartphone.svg" class="icon" alt="" onload="SVGInject(this)" />
+                </div>
+
+                <div class="bg-icon-white" id="icon2-fig9">
+                    <img src="svg/icon-heart.svg" class="icon" alt="" onload="SVGInject(this)" />
+                </div>
+
+                <div class="bg-icon-white" id="icon3-fig9">
+                    <img src="svg/icon-card.svg" class="icon" alt="" onload="SVGInject(this)" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!--==============================-->
+    <!--===== POR TRÁS DISSO SÃO PESSOAS =====-->
+    <!--==============================-->
+    <section class="container" id="section-4">
+        <div class="row">
+            <div class="grid-6">
+                <div class="people-paybank p-3">
+                    <img src="svg/img1-paybank.png"  alt="" />
+                </div>
+            </div>
+            <div class="grid-6">
+                <h6 class="uppercase color-gradient h7">Real People</h6>
+                <h3 class="mt-1">
+                    Behind all this technology, our main goal is: <span class="color-gradient">people</span>
+                </h3>
+                <p class="mt-3">
+                   At Paybank, we believe the future of finance is driven by real people with real stories. Every innovation, every tool, is designed to make your life easier and transform the way you manage your money.
+                </p>
+            </div>
+            
+        </div>
+        <div class="row">
+            <div class="grid-6">
+                <div class="people-paybank p-3">
+                    <img src="svg/img2-paybank.png" alt="" />
+                </div>
+
+                <a href="#" class="btn-white flex-start-row mt-4" style="display: inline-block;">
+                    <div class="flex-start-row">
+                        <img src="svg/icon-instagram.svg" class="icon fill-svg-green" alt="" onload="SVGInject(this)" /> 
+                        <h6 class="h7 mx-1">Instagram</h6>
+                        <img src="svg/icon-arrow-up.svg" class="icon fill-svg-green" alt="" onload="SVGInject(this)" /> 
+                    </div>
+                </a>
+
+                <h4 class="mt-3">Follow us on <br /> Instagram and join our journey</h4>
+            </div>
+            <div class="grid-6">
+                <div class="people-paybank p-2">
+                    <img src="svg/img3-paybank.png" alt="" />
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+
+    <!--==============================-->
+    <!--===== SUA SEGURANÇA É NOSSA PRIORIDADE =====-->
+    <!--==============================-->
+    <section class="container" id="section-5">
+        <div class="row">
+            <div class="grid-5">
+                <h6 class="uppercase color-gradient h7" data-i18n="investment-tag">Investments</h6>
+                <h3 class="mt-1">
+                    Your security is our <span class="color-gradient py-1">priority</span> 
+                </h3>
+                <p class="mt-3">
+                   Your security, trustworthiness, and control over your finances are our top commitment at Paybank.
+                </p>
+
+                <div class="mt-3 pb-4 bb-gray hidden flex-start-row">
+                    <div class="bg-icon-white icon-click mr-1">
+                        <img src="svg/icon-smartphone.svg" class="icon " alt="" onload="SVGInject(this)" />
+                    </div>
+
+                    <div class="bg-icon-white icon-click mr-1">
+                        <img src="svg/icon-fingerprint.svg" class="icon " alt="" onload="SVGInject(this)" />
+                    </div>
+
+                    <div class="bg-icon-white icon-click mr-1">
+                        <img src="svg/icon-card.svg" class="icon " alt="" onload="SVGInject(this)" />
+                    </div>
+
+                    <div class="bg-icon-white icon-click mr-1">
+                        <img src="svg/icon-shield.svg" class="icon " alt="" onload="SVGInject(this)" />
+                    </div>
+                </div>
+
+                <div class="mt-3 relative" style="min-height: 180px;">
+                    
+
+                    <div class="text-click">
+                        <h4>Card Control via App</h4>
+                    <p class="mt-2">Lost your card or suspect theft? Block and unblock your card instantly through the app.</p>
+                    </div>
+
+                    <div class="text-click">
+                        <h4>Protected Access</h4>
+                    <p class="mt-2">An extra layer of security to access the app using facial recognition, fingerprint, or password.</p>
+                    </div>
+
+                    <div class="text-click">
+                        <h4>Support</h4>
+                    <p class="mt-2">Enter your password to confirm transactions and report any unauthorized activity.</p>
+                    </div>
+
+                    <div class="text-click">
+                        <h4>Secure Transactions</h4>
+                    <p class="mt-2">Enter your password to confirm transactions and report any unauthorized activity.</p>
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="grid-1 disappear"></div>
+            <div class="grid-6 relative" style="min-height: 260px;">
+                <img src="svg/fig5-paybank.png" class="img-paybank" alt="" loading="lazy" onload="SVGInject(this)" />
+                <img src="svg/fig6-paybank.png" class="img-paybank" alt="" loading="lazy" onload="SVGInject(this)" />
+                <img src="svg/fig7-paybank.png" class="img-paybank" alt="" loading="lazy" onload="SVGInject(this)" />
+                <img src="svg/fig8-paybank.png" class="img-paybank" alt="" loading="lazy" onload="SVGInject(this)" />
+
+                <img src="svg/pattern.svg" class="pattern-paybank" alt="" loading="lazy" onload="SVGInject(this)" />
+            </div>
+        </div>
+    </section>
+
+
+    <!--==============================-->
+    <!--===== INVESTIMENTOS =====-->
+    <!--==============================-->
+    <section class="container" id="section-6">
+        <div class="row">
+            <div class="grid-6">
+                <h6 class="uppercase color-gradient">Investments</h6>
+                <h3 class="mt-1">
+                    More money in your <span class="color-gradient py-1">wallet</span> 
+                </h3>
+
+                <div>
+                    
+                    <h6 class="color-gray mt-4">To get started, how much would you like to invest?</h6>
+                    <div class="flex-space">
+                        <h5 class="mt-1 bold">R$ <span class="money-investment">1000</span> </h5>
+                        <div class="flex-start-row">
+                            
+                            <div class="button-minus flex-center button-minus-money">
+                                <img src="svg/icon-minus.svg" class="icon" alt="" onload="SVGInject(this)" />
+                            </div>
+                            <div class="button-plus flex-center ml-3 button-plus-money">
+                                <img src="svg/icon-plus.svg" class="icon" alt="" onload="SVGInject(this)" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h6 class="color-gray mt-3">How long would you like to leave your money invested?</h6>
+                    <div class="flex-space">
+                        <h5 class="mt-1 bold"> <span class="time-investment">12</span> months</h5>
+                        <div class="flex-start-row">
+                            
+                            <div class="button-minus flex-center button-minus-time">
+                                <img src="svg/icon-minus.svg" class="icon" alt="" onload="SVGInject(this)" />
+                            </div>
+                            <div class="button-plus flex-center ml-3 button-plus-time">
+                                <img src="svg/icon-plus.svg" class="icon" alt="" onload="SVGInject(this)" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="grid-1 disappear"></div>
+            <div class="grid-5">
+
+                <p class="mt-1">
+                    Here at Paybank, you invest with at least <b>100% of the CDI (13.75% p.a.)</b> 
+                automatically. Here, your money earns much more than a savings account. 
+                Enter the amounts and see for yourself.
+                </p>
+
+                <div class="bt-gray mt-4">
+                <h6 class="color-gray mt-4">Your wallet will have</h6>
+                <h2 class="color-gradient my-2">R$ <span class="result-investment">60845.54</span> </h2>
+                <h6 class="color-gray">in 1 year earning with PayBank</h6>
+
+            </div>
+
+
+                <p class="text-center p5 mt-6" style="max-width: 580px;">
+                Values used in the investment simulator 
+                (based on the last update - these values may change according to the market): <br/>
+                Last update date: 03/03/23 
+            </p>
+
+            </div>
+        </div>
+    </section>
+
+
+    
+    <!--==============================-->
+    <!--===== CARTAO PAYBANK =====-->
+    <!--==============================-->
+    <section class="container" id="section-7">
+        <div class="row">
+            <div class="grid-6 relative div-card">
+
+                    <div class="card-fig card-verse card-black card-1-scrub">
+                        <div class="card-number p-2">
+                            <img class="card-chip" src="svg/chip.png" class="icon" alt="" onload="SVGInject(this)" />
+                            <img src="svg/mastercard-logo.svg" class="icon" alt="" onload="SVGInject(this)" />
+                            <h6 class="color-white h7 text-right mt-1">•••• 4859</h6>
+                        </div>
+                    </div>
+    
+                    <div class="card-fig card-front card-2-scrub">
+                        <div class="card-logo p-2">
+                            <img src="svg/logo-pay-bank.png" class="icon" alt="" onload="SVGInject(this)" />
+                        </div>
+                        <div class="card-contactless p-2">
+                            <img class="card-chip" src="svg/chip.png" class="icon" alt="" onload="SVGInject(this)" />
+                            <img src="svg/icon-contactless.svg" class="icon-s" alt="" onload="SVGInject(this)" />
+                        </div>
+    
+                        <div class="card-content-description p-2">
+                            <h6 class="color-white h7">PATRIQUE P PORTO</h6>
+    
+                            <img src="svg/mastercard-logo.svg" class="icon mt-3" alt="" onload="SVGInject(this)" />
+                        </div>
+                    </div>
+                
+                
+            </div>
+            <div class="grid-6">
+                <h6 class="uppercase color-gradient">A card to call your own</h6>
+                <h2 class="mt-1">
+                    Minimalistic. Simple. Efficient.
+                </h2>
+                <p class="mt-3">
+                    The Revid card features an RFID transponder in its core, allowing you to pay with a simple tap using contactless technology.
+
+                </p>
+
+                <div class="flex-start-row mt-4 mb-4">
+                    <div class="bg-icon">
+                        <img src="svg/icon-vip.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="ml-2">
+                        <h6>VIP Lounge Access</h6>
+                    <p>Access our exclusive VIP customer group for special services and offers.</p>
+                    </div>
+                </div>
+
+                <div class="flex-start-row mt-2 mb-4">
+                    <div class="bg-icon">
+                        <img src="svg/icon-card-virtual.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="ml-2">
+                        <h6>Virtual Card</h6>
+                    <p>Track your credit card balance and make online purchases using your virtual card.</p>
+                    </div>
+                </div>
+
+                <div class="flex-start-row mt-2 mb-4">
+                    <div class="bg-icon">
+                        <img src="svg/icon-download.svg" class="icon" alt="" onload="SVGInject(this)" />
+                    </div>
+                    <div class="ml-2">
+                        <h6>Create a deposit</h6>
+                    <p>Deposit your money in a personalized way that only Paybank offers.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!--==============================-->
+    <!--===== TUDO QUE VOCÊ PRECISA =====-->
+    <!--==============================-->
+    <div class="bg-black-light relative hidden">
+
+        <div class="bg-cta">
+            <img src="svg/bg-hero.svg" alt="" onload="SVGInject(this)" /> 
+        </div>
+
+        <section class="container" id="section-8">
+            <div class="row text-cta">
+                <div class="grid-2"></div>
+                <div class="grid-8 flex-center flex-column">
+                    <h6 class="uppercase color-gradient text-center">paybank</h6>
+                    <h2 class="mt-1 color-white text-center">
+                        Everything you need in one place
+                    </h2>
+                    <p class="mt-3 text-center">
+                        We plant a tree for every person who pre-registers and for every new customer. And we plan to plant millions.
+                    </p>
+
+                    <a href="#" class="btn mt-4">Join us</a>
+                </div>
+                <div class="grid-2"></div>
+            </div>
+        </section>
+    </div>
+
+
+    <!--==============================-->
+    <!--========== FOOTER ============-->
+    <!--==============================-->
+    <footer class="mt-4">
+        <div class="row bb-gray">
+            <div class="grid-4 flex-start-row">
+                <img src="svg/logo-paybank.svg" class="icon" alt="" onload="SVGInject(this)" />
+                <h6 class="ml-1">Paybank.</h6> 
+            </div>
+            <div class="grid-4">
+                <h5 data-i18n="footer-newsletter">Be the first to receive news about our banking services</h5>
+            </div>
+            <div class="grid-4 flex-start-row">
+                <input type="text" placeholder="Digite aqui o seu e-mail" data-i18n-placeholder="footer-email-placeholder">
+                <button class="btn-send flex-center ml-2">
+                    <img src="svg/icon-send.svg" class="icon-s" alt="" onload="SVGInject(this)" />
+                </button>
+            </div>
+        </div>
+        <div class="row">
+            <div class="grid-3">
+                <h5 data-i18n="footer-connected">
+                    Stay connected with us anywhere!
+                </h5>
+            </div>
+            <div class="grid-5 flex-center mt-3">
+                <a href="#" class="mx-1 bg-social-networks"> <img src="svg/icon-facebook.svg" class="icon w-auto" alt="" onload="SVGInject(this)" /> </a>
+                <a href="#" class="mx-1 bg-social-networks"> <img src="svg/icon-instagram.svg" class="icon w-auto" alt="" onload="SVGInject(this)" /> </a>
+                <a href="#" class="mx-1 bg-social-networks"> <img src="svg/icon-twitter.svg" class="icon w-auto" alt="" onload="SVGInject(this)" /> </a>
+                <a href="#" class="mx-1 bg-social-networks"> <img src="svg/icon-youtube.svg" class="icon w-auto" alt="" onload="SVGInject(this)" /> </a>
+            </div>
+            <div class="grid-4">
+                <div class="flex-start-row mt-1">
+                    <a href="#" class="btn-white flex-start-row">
+                        <img src="svg/icon-apple.svg" class="icon fill-svg-green" alt="" onload="SVGInject(this)" /> 
+                        <h6 class="h7 ml-1">Apple&nbsp;Pay</h6>
+                    </a>
+                    <a href="#" class="btn-white flex-start-row ml-2">
+                        <img src="svg/icon-googleplay.svg" class="icon fill-svg-green" alt="" onload="SVGInject(this)" /> 
+                        <h6 class="h7 ml-1">Google&nbsp;Pay</h6>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="grid-3 py-0">
+                <p class="text-center">© 2025 PayBank.com - <span data-i18n="footer-rights">All Rights Reserved</span></p>
+            </div>
+            <div class="grid-3 py-0 disappear"></div>
+            <div class="grid-3 py-0 disappear"></div>
+            <div class="grid-3 py-0 flex-center">
+                <p class="text-center">Powered by Minhal</p>
+                <a href="" class="ml-1" target="_blank">
+                    <img src="svg/icon-ny.svg" class="icon" alt="" onload="SVGInject(this)" /> 
+                </a>
+            </div>
+        </div>
+    </footer>
+
+
+    <!--=============================-->
+    <!--============ JS ============-->
+    <!--=============================-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/gsap.min.js" integrity="sha512-f8mwTB+Bs8a5c46DEm7HQLcJuHMBaH/UFlcgyetMqqkvTcYg4g5VXsYR71b3qC82lZytjNYvBj2pf0VekA9/FQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.4/ScrollTrigger.min.js" integrity="sha512-A64Nik4Ql7/W/PJk2RNOmVyC/Chobn5TY08CiKEX50Sdw+33WTOpPJ/63bfWPl0hxiRv1trPs5prKO8CpA7VNQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="js/script.js"></script>
+    <script src="js/translations.js"></script>
+
+</body>
+</html>
